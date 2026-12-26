@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0410-split-array-largest-sum](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0410-split-array-largest-sum) |
+| [0455-assign-cookies](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0560-subarray-sum-equals-k) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0242-valid-anagram) |
+| [0455-assign-cookies](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0455-assign-cookies) |
 | [0905-sort-array-by-parity](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0905-sort-array-by-parity) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Counting
@@ -177,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0443-string-compression) |
+| [0455-assign-cookies](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0455-assign-cookies) |
 | [0567-permutation-in-string](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0567-permutation-in-string) |
 | [0876-middle-of-the-linked-list](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0905-sort-array-by-parity) |
@@ -187,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0011-container-with-most-water) |
 | [0410-split-array-largest-sum](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0410-split-array-largest-sum) |
+| [0455-assign-cookies](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0455-assign-cookies) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -314,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0075-sort-colors) |
+| [0455-assign-cookies](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0455-assign-cookies) |
 ## Bubble Sort
 |  |
 | ------- |
