@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0054-spiral-matrix) |
+| [0055-jump-game](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0055-jump-game) |
 | [0073-set-matrix-zeroes](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0075-sort-colors) |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0055-jump-game) |
 | [0118-pascals-triangle](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0131-palindrome-partitioning](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0131-palindrome-partitioning) |
@@ -190,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0860-lemonade-change) |
