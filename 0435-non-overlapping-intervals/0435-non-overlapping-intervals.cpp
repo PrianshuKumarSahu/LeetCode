@@ -13,6 +13,6 @@ public:
                 freetime = intervals[i][1];
             }
         }
-        return (n - count);
+        return (n-count);
     }
 };
