@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0135-candy](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -198,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0055-jump-game) |
+| [0135-candy](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0135-candy) |
 | [0410-split-array-largest-sum](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/PrianshuKumarSahu/LeetCode/tree/master/0455-assign-cookies) |
